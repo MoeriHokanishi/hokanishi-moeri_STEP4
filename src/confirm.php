@@ -33,6 +33,7 @@
             echo"<p>電話番号：" . htmlspecialchars($phone, ENT_QUOTES, 'UTF-8')."</p>";
             echo"<p>メールアドレス：" . htmlspecialchars($email, ENT_QUOTES, 'UTF-8')."</p>";
             echo"<p>住所：" . htmlspecialchars($address, ENT_QUOTES, 'UTF-8')."</p>";
+            echo"<p>質問：" . htmlspecialchars($question, ENT_QUOTES, 'UTF-8')."</p>";
             echo"<p>性別：" . htmlspecialchars($gender, ENT_QUOTES, 'UTF-8')."</p>";
         }
     }else{
