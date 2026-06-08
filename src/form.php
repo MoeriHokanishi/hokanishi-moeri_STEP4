@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <title>フォーム入力</title>
-        <link rel="stylesheet" href="style.css?v=3">
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <h1>フォーム入力</h1>
