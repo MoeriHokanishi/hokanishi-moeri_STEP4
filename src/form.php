@@ -10,34 +10,29 @@
         <form action="confirm.php" method="post">
 
             <label for="name">名前:</label>
-            <input type="text" id="name" name="name"><br><br>
+            <input type="text" id="name" name="name">
 
             <label for="age">年齢:</label>
-            <input type="text" id="age" name="age"><br><br>
+            <input type="text" id="age" name="age">
 
             <label for="phone">電話番号:</label>
-            <input type="tel" id="phone" name="phone"><br><br>
+            <input type="tel" id="phone" name="phone">
 
             <label for="email">メールアドレス:</label>
-            <input type="text" id="email" name="email"><br><br>
+            <input type="text" id="email" name="email">
 
             <label for="address">住所:</label>
-            <input type="text" id="address" name="address"><br><br>
+            <input type="text" id="address" name="address">
 
             <label for="question">質問:</label>
-            <textarea id="question" name="question" rows="4"></textarea><br><br>
+            <textarea id="question" name="question" rows="2"></textarea>
 
             <label for="gender">性別:</label>
-                <div class="select-box">
                 <select name="gender" id="gender-select">
-                    <option $value="男性">男性</option>
-                    <option $value="女性">女性</option>
-                    <option $value="回答しない">回答しない</option>
+                    <option value="男性">男性</option>
+                    <option value="女性">女性</option>
+                    <option value="回答しない">回答しない</option>
                 </select>
-                </div>
-                <div class="select-box-arrow"></div>
-
-            <br><br>
 
             <button type="submit">送信</button>
 
